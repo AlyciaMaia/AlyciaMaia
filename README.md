@@ -1,4 +1,5 @@
-## Hi there 👋
+## Olá! 👋
+#### Sou estudante de análise e desenvolvimento de sistemas e aqui compartilho meus desafios e aprendizados.
 
 <!--
 **AlyciaMaia/AlyciaMaia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
